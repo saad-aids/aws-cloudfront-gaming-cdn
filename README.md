@@ -28,6 +28,11 @@
 ![S1 step](step1.png)
 
 
+*b) now we will go to instance select the instance and copy the public DNS*
+
+
+
+
 
 
 
