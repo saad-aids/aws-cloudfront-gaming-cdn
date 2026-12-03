@@ -22,6 +22,14 @@
 
 **EC2 instance: Dynamic content (web server) ke liye**
 
+**STEPS**
+*a) first of all we will go to aws management console and in that console we will search EC2 i.e Elastic Cloud Compute*
+
+[ S1 step](step 1.png)
+
+
+
+
 
 
 
