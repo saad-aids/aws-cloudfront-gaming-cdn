@@ -32,6 +32,16 @@
 
 ![step2](step2.png)
 
+*c)*
+
+![](step3a.png)
+![](step3b.png)
+![](step3c.png)
+
+
+
+
+
 
 
 
