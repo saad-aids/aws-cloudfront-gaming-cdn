@@ -41,8 +41,19 @@
 *d) no we are going towards the cloudfront after that we will create an distribution by following some steps we will use free plan and move towards next*
 
 ![](step4.png)
+
 ![](step5.png)
+
 ![](step6.png)
+
+![](step7.png)
+
+![](step8.png)
+
+![](step6.png)
+
+
+
 
 
 
