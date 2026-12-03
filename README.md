@@ -2,9 +2,29 @@
 
 **Problem Statement: Game startup ke slow loading time aur global latency ka issue.**
 
-**Amazon CloudFront (CDN) + Amazon S3 ka use karke edge locations par content cache karna **
+**Amazon CloudFront (CDN) + Amazon S3 ka use karke edge locations par content cache karna**
 **Steps Followed: S3 bucket creation, Origin Access Control (OAC), aur CloudFront distribution setup ke key steps.**
 **Key Learnings: Latency reduction, caching, aur global content delivery.**
 
-*Amazon Web Services' content delivery network (CDN) that [Highlight start] speeds up the delivery of static and dynamic web content, APIs, and video streams through a global network of edge locations and regional edge caches*
+*Amazon Web Services' content delivery network (CDN) that speeds up the delivery of static and dynamic web content, APIs, and video streams through a global network of edge locations and regional edge caches*
+
+
+<img width="1536" height="2475" alt="Scripted dialogue" src="https://github.com/user-attachments/assets/6a347a4c-309b-43a9-b0ca-9245b1b30f3c" />
+
+
+<img width="1071" height="491" alt="cloud" src="https://github.com/user-attachments/assets/cac5c0ae-325c-4922-b46d-1fb9f92781f2" />
+
+**Left side (Users geolocation #1 se #4): Yeh Global customers hain—yaani duniya ke alag-alag countries mein baithe players jo aapki gaming website khol rahe hain.**
+
+**Right side (Region mein Amazon S3 aur EC2): Yeh aapke main Origin servers hain jahan asli data rakha hai:**
+
+**Amazon S3: Static files (images, HTML, CSS, videos) ke liye.**
+
+**EC2 instance: Dynamic content (web server) ke liye**
+
+
+
+
+
+
 
