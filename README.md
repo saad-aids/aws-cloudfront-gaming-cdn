@@ -50,9 +50,19 @@
 
 ![](step8.png)
 
-![](step6.png)
+
 
 *e) in distribution by going down towards  Specify origin we will now do some chnages to selecting as http and selecting port as 80*
+
+
+![](step6.png)
+
+*f) we will do some basic setings and will move forward*
+
+![](step9.png)
+
+
+
 
 
 
