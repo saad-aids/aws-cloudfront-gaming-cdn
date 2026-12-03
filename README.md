@@ -32,11 +32,11 @@
 
 ![step2](step2.png)
 
-*c)*
+*c) now we will go to ec2 and di *
 
 ![](step3a.png)
 ![](step3b.png)
-![](step3c.png
+![](step3c.png)
 
 *d) no we are going towards the cloudfront after that we will create an distribution by following some steps we will use free plan and move towards next*
 
